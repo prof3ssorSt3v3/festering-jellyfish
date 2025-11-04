@@ -23,7 +23,7 @@ class MyApp extends StatelessWidget {
         appBar: AppBar(
           title: Text('Layout Practice'),
         ),
-        body: Seven(),
+        body: One(),
       ),
     );
   }
